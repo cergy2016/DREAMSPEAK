@@ -1,0 +1,6 @@
+{
+  "name": "DreamSpeak English",
+  "description": "A serene 1-hour English listening practice app with audio stories, synchronized transcripts, ambient soundscapes, vocabulary practice, and progress analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
